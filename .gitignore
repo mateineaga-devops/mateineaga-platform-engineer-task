@@ -1,0 +1,10 @@
+**/.terraform
+.claude
+.terraform.lock.hcl
+**/*.tfplan
+**/node_modules
+**/package-lock.json
+.jfrog
+**/*.tfstate
+**/*.tfbackend
+**/*.conf
